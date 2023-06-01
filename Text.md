@@ -8,7 +8,7 @@ Changes the text in the top text frame of the card.
 
 Allows for creation and edition of the different description elements.
 
-![image](https://github.com/ZPMods/four-souls-card-maker/assets/61545749/bec0918c-c2b3-41c1-8817-ada5840dfb4a)
+![image](https://github.com/ZPMods/four-souls-card-maker/assets/61545749/1ffdd3b6-16a9-420a-83bb-1a9c21aee38d)
 
 All description elements will try to fit the available space (depending on the [**Base Type**](https://github.com/ZPMods/four-souls-card-maker/wiki/Card-Type#base-type), and can be tweaked individually.
 
