@@ -19,3 +19,26 @@ Once you choose a type, some things in the editor will change:
 * The **Background**, **Border** and **Foreground** menus' content.
 * What **Stats** can be changed.
 * Whether or not the **Starting Item** menu gets shown.
+
+# The other three menus
+
+The **Background**, **Border** and **Foreground** menus all define the look of different layers of the card. The content of those menus depend on the chosen **Type**.  
+For each of those, a custom image can be set using the "Custom..." option. If the image chosen doesn't have the correct dimension, it will get stretched to fit.
+
+## Background
+
+It contains all the possible backgrounds of the selected type. When making a custom background, it is not necessary to include the text frames, are those handled by the **Foreground**.
+
+It displays behind everything else.
+
+## Border
+
+It contains the card border for **Active** and **Passive** items, except for **Starting Items**, which use different borders.
+
+It displays in front of the **Background** and the **Main Art**, but behind the **Foreground** and **Top Art**.
+
+## Foreground
+
+It contains all the possible text frames of the selected type.
+
+It displays in front of everything, except the **Top Art**.
