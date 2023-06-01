@@ -26,7 +26,7 @@ Adds a text element in the description.
 
 Editing the text field will change the text on the card in real time.
 
-Typing "[HP]", "[ATK]" or "[DICE]" will replace it with its corresponding icon.
+Typing "[HP]", "[ATK]" or "[DICE]" will replace the text with the corresponding icon.
 
 ![image](https://github.com/ZPMods/four-souls-card-maker/assets/61545749/8aa0d843-f5c9-4d10-acab-f6ba53f041df)
 
