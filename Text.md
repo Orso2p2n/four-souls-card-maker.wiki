@@ -40,6 +40,8 @@ In the settings:
 
 Adds a separator in the description.
 
+![image](https://github.com/ZPMods/four-souls-card-maker/assets/61545749/0c32dcc3-ce57-4ee9-915c-b788f662e0ec)
+
 There are 3 options availables:
 * "Strong", an opaque grey line.
 * "Light", a semi-transparent grey line.
