@@ -15,7 +15,7 @@ The **Type** menu contains the different card types defined by the different [de
 _Notes: The Monster deck is separated into Monster and Event, due to the structure change between those two kind of cards._  
 _The Room deck is not included (for now) due to the vastly different structure of those cards._
 
-Once you choose a type, some things on the editor will change:
+Once you choose a type, some things in the editor will change:
 * The **Background**, **Border** and **Foreground** menus' content.
 * What **Stats** can be changed.
 * Whether or not the **Starting Item** menu gets shown.
