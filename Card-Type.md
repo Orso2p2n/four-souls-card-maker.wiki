@@ -2,7 +2,7 @@ The first four menus are used to define the **Card Type** by selecting different
 
 ![image](https://github.com/ZPMods/four-souls-card-maker/assets/61545749/f8ebb0af-db92-46a0-9c29-4445185096f4)
 
-## Base Type
+# Base Type
 
 The **Type** menu contains the different card types defined by the different [decks in the game](https://foursouls.com/cards/):
 * Loot
