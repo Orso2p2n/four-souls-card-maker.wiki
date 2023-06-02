@@ -16,7 +16,7 @@
 
 # Save & Export
 
-[Saving]()
+[Saving](https://github.com/ZPMods/four-souls-card-maker/wiki/Saving)
 
 [Exporting]()
 
