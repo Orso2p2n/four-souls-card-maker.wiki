@@ -4,6 +4,10 @@
 
 [Title & Description](https://github.com/ZPMods/four-souls-card-maker/wiki/Title-&-Description)
 
+[Tags](https://github.com/ZPMods/four-souls-card-maker/wiki/Tags)
+
+[Selection Properties](https://github.com/ZPMods/four-souls-card-maker/wiki/Selection-Properties)
+
 # Additional Information
 
 [Layer Order](https://github.com/ZPMods/four-souls-card-maker/wiki/Additional-Information#layer-order)
