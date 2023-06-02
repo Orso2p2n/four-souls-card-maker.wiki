@@ -1,3 +1,5 @@
+[Home](https://github.com/ZPMods/four-souls-card-maker/wiki/Home)
+
 # Menus Overview
 
 [Card Type](https://github.com/ZPMods/four-souls-card-maker/wiki/Card-Type)
@@ -18,7 +20,7 @@
 
 [Saving](https://github.com/ZPMods/four-souls-card-maker/wiki/Saving)
 
-[Exporting]()
+[Exporting](https://github.com/ZPMods/four-souls-card-maker/wiki/Exporting)
 
 # Additional Information
 
