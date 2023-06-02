@@ -42,3 +42,11 @@ It displays in front of the **Background** and the **Main Art**, but behind the 
 It contains all the possible text frames of the selected type.
 
 It displays in front of everything, except the **Top Art**.
+
+## Full List
+
+<details>
+<summary>Click to reveal</summary>
+<br>
+This is how you dropdown.
+</details>
