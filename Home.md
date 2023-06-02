@@ -6,4 +6,4 @@ This was made by a fan of the game and is not official in any way. *The Binding 
 
 Use the sidebar on the right to navigate the wiki, as information is organized depending on the layout of the application.
 
-If you see any english mistake or confusing information, feel free to report it.
+If you spot any english mistake or confusing information, feel free to report it.
