@@ -16,11 +16,11 @@ Clicking the "Export..." button will open the export menu.
 
 ![image](https://github.com/ZPMods/four-souls-card-maker/assets/61545749/2b172b7c-d842-403d-b426-5a555d3e18e6)
 
-"File or Folder to export" is used to select what to export. By default, it will export the currently open card.
-Selecting another card will load it and export it.
+"File or Folder to export" is used to select what to export. By default, it will export the currently open card.  
+Selecting another card will load it and export it.  
 Selecting a folder will load and export all the cards in it.
 
 "Export Location" is used to select where to export. By default, it will export in the same location as the exported card.
 
-"Export for Tabletop" and "Export for Printing" are used to define which export options to use.
+"Export for Tabletop" and "Export for Printing" are used to define which export options to use.  
 They both have a "Create Folder" option. If ticked, a "tabletop" and/or "printing" folder will be created at the export location, and the corresponding cards will be put in it.
