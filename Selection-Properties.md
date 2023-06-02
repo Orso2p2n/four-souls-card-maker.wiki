@@ -1,8 +1,8 @@
-Most image elements are selectable. They can be moved around the card and rescaled. You can select one of those element by clicking on it.
+Most image elements on the card are selectable. They can be moved around the card and rescaled. You can select one of those element by clicking on it.
 
 ![image](https://github.com/ZPMods/four-souls-card-maker/assets/61545749/8d37bd7f-75c6-47e3-9be6-cedd73a16cd2)
 
-When an element is selected, the *Selection Properties* turn on.
+When an element is selected, the **Selection Properties** turn on.
 
 ![image](https://github.com/ZPMods/four-souls-card-maker/assets/61545749/4bf46c75-5193-4795-9f6f-b8a0b9788663)
 
