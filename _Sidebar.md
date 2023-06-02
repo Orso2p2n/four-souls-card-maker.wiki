@@ -2,7 +2,7 @@
 
 [Card Type](https://github.com/ZPMods/four-souls-card-maker/wiki/Card-Type)
 
-[Text](https://github.com/ZPMods/four-souls-card-maker/wiki/Text)
+[Title & Description](https://github.com/ZPMods/four-souls-card-maker/wiki/Title-&-Description)
 
 # Additional Information
 
