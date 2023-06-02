@@ -1,4 +1,4 @@
-[Home](https://github.com/ZPMods/four-souls-card-maker/wiki/)
+[Home](https://github.com/ZPMods/four-souls-card-maker/wiki)
 
 # Menus Overview
 
