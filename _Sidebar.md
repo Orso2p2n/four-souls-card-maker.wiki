@@ -10,6 +10,8 @@
 
 [Icons](https://github.com/ZPMods/four-souls-card-maker/wiki/Icons)
 
+[Custom Art](https://github.com/ZPMods/four-souls-card-maker/wiki/Custom-Art)
+
 [Selection Properties](https://github.com/ZPMods/four-souls-card-maker/wiki/Selection-Properties)
 
 # Additional Information
