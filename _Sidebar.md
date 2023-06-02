@@ -8,6 +8,8 @@
 
 [Art](https://github.com/ZPMods/four-souls-card-maker/wiki/Art)
 
+[Icons](https://github.com/ZPMods/four-souls-card-maker/wiki/Icons)
+
 [Selection Properties](https://github.com/ZPMods/four-souls-card-maker/wiki/Selection-Properties)
 
 # Additional Information
