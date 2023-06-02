@@ -6,6 +6,8 @@
 
 [Tags](https://github.com/ZPMods/four-souls-card-maker/wiki/Tags)
 
+[Art](https://github.com/ZPMods/four-souls-card-maker/wiki/Art)
+
 [Selection Properties](https://github.com/ZPMods/four-souls-card-maker/wiki/Selection-Properties)
 
 # Additional Information
